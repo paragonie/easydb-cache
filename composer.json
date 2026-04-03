@@ -37,8 +37,7 @@
         "php": "^8",
         "ext-pdo": "*",
         "paragonie/easydb": "^3",
-        "paragonie/hidden-string": "^2",
-        "paragonie/sodium_compat": "^1.21|^2"
+        "paragonie/hidden-string": "^2"
     },
     "autoload": {
         "psr-4": {
